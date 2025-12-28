@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Compras - Ano Novo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+        
+        h1 {
+            text-align: center;
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 2em;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
+        
+        .category {
+            margin-bottom: 30px;
+            border-left: 4px solid #667eea;
+            padding-left: 15px;
+        }
+        
+        .category h2 {
+            color: #764ba2;
+            font-size: 1.4em;
+            margin-bottom: 15px;
+        }
+        
+        .item {
+            padding: 10px;
+            margin: 8px 0;
+            background: #f8f9fa;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .item:hover {
+            background: #e9ecef;
+        }
+        
+        .checkbox {
+            width: 20px;
+            height: 20px;
+            margin-right: 12px;
+            cursor: pointer;
+        }
+        
+        .sub-items {
+            margin-left: 30px;
+            margin-top: 10px;
+            font-size: 0.95em;
+            color: #555;
+        }
+        
+        .comprar-section {
+            background: #fff3cd;
+            border: 2px solid #ffc107;
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 30px;
+        }
+        
+        .comprar-section h2 {
+            color: #856404;
+            margin-bottom: 15px;
+        }
+        
+        .comprar-item {
+            background: white;
+            padding: 12px;
+            margin: 8px 0;
+            border-radius: 8px;
+            border-left: 4px solid #ffc107;
+            font-weight: bold;
+        }
+        
+        @media print {
+            body {
+                background: white;
+            }
+            .container {
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎉 Lista de Compras - Ano Novo 🎊</h1>
+        <p class="subtitle">Ceia de Ano Novo - Organizada por Categoria</p>
+        
+        <div class="category">
+            <h2>🧀 Entradinha 1</h2>
+            <div class="item">
+                <input type="checkbox" class="checkbox">
+                <span>Cream cheese</span>
+            </div>
+            <div class="item">
+                <input type="checkbox" class="checkbox">
+                <span>Batata Pringles</span>
+            </div>
+        </div>
+        
+        <div class="category">
+            <h2>🍅 Entradinha 2</h2>
+            <div class="item">
+                <input type="checkbox" class="checkbox">
+                <span>Salame</span>
+            </div>
+            <div class="item">
+                <input type="checkbox" class="checkbox">
+                <span>Azeitonas</span>
+            </div>
+            <div class="item">
+                <input type="checkbox" class="checkbox">
+                <span>Tomate cereja 🍒</span>
+            </div>
+        </div>
+        
+        <div class="category">
+            <h2>🍽️ Acompanhamentos do Prato Principal</h2>
+            
+            <div class="item">
+                <input type="checkbox" class="checkbox">
+                <span><strong>Lentilha com Linguiça Calabresa e Bacon</strong></span>
+            </div>
+            <div class="sub-items">
+                • Lentilha<br>
+                • Linguiça calabresa<br>
+                • Bacon
+            </div>
+            
+            <div class="item">
+                <input type="checkbox" class="checkbox">
+                <span><strong>Arroz Branco</strong></span>
+            </div>
+            
+            <div class="item">
+                <input type="checkbox" class="checkbox">
+                <span><strong>Farofa com Linguiça, Bacon e Cebola</strong></span>
+            </div>
+            <div class="sub-items">
+                • Farinha de mandioca<br>
+                • Linguiça<br>
+                • Bacon<br>
+                • Cebola
+            </div>
+            
+            <div class="item">
+                <input type="checkbox" class="checkbox">
+                <span><strong>Maionese</strong></span>
+            </div>
+            <div class="sub-items">
+                • Cenoura<br>
+                • Vagem<br>
+                • Batata<br>
+                • Maionese
+            </div>
+        </div>
+        
+        <div class="category">
+            <h2>🍗 Pratos Principais</h2>
+            
+            <div class="item">
+                <input type="checkbox" class="checkbox">
+                <span><strong>Frango Fiesta</strong></span>
+            </div>
+            
+            <div class="item">
+                <input type="checkbox" class="checkbox">
+                <span><strong>Fricassê</strong></span>
+            </div>
+            <div class="sub-items">
+                • Peito de frango<br>
+                • Batata palha<br>
+                • Mussarela<br>
+                • Requeijão<br>
+                • Creme de leite<br>
+                • Queijo ralado
+            </div>
+        </div>
+        
+        <div class="category">
+            <h2>🍰 Sobremesas</h2>
+            
+            <div class="item">
+                <input type="checkbox" class="checkbox">
+                <span><strong>Rabanada</strong></span>
+            </div>
+            <div class="sub-items">
+                • Pão italiano<br>
+                • Canela<br>
+                • Leite condensado<br>
+                • Leite<br>
+                • Nutella<br>
+                • Morango<br>
+                • Cerejas (decoração)
+            </div>
+            
+            <div class="item">
+                <input type="checkbox" class="checkbox">
+                <span>Panetone com sorvete</span>
+            </div>
+            <div class="sub-items">
+                • Panetone<br>
+                • Sorvete
+            </div>
+            
+            <div class="item">
+                <input type="checkbox" class="checkbox">
+                <span>Pudim de leite</span>
+            </div>
+        </div>
+        
+        <div class="category">
+            <h2>🥤 Bebidas</h2>
+            <div class="item">
+                <input type="checkbox" class="checkbox">
+                <span>Refrigerante</span>
+            </div>
+            <div class="item">
+                <input type="checkbox" class="checkbox">
+                <span>Cerveja</span>
+            </div>
+        </div>
+        
+        <div class="category">
+            <h2>🎨 Decoração da Mesa</h2>
+            <div class="item">
+                <input type="checkbox" class="checkbox">
+                <span>Uva</span>
+            </div>
+            <div class="item">
+                <input type="checkbox" class="checkbox">
+                <span>Pêssego</span>
+            </div>
+        </div>
+        
+        <div class="comprar-section">
+            <h2>⚠️ PRODUTOS PARA COMPRAR SEPARADAMENTE</h2>
+            <div class="comprar-item">✓ Cream cheese</div>
+            <div class="comprar-item">✓ Mussarela</div>
+            <div class="comprar-item">✓ Linguiça calabresa</div>
+            <div class="comprar-item">✓ Cerveja</div>
+        </div>
+    </div>
+</body>
+</html>
